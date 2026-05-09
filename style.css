@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+body {
+    background-color: black;
+    font-family: "Roboto", sans-serif;
+    padding: %;
+    margin-left: 35%;
+    margin-right: auto;
+}
+
+.post {
+    background-color: white;
+    height: auto;
+    width: 400px;
+
+}
+
+.post-header {
+    display: flex;
+
+}
+
+.post-header-text {
+    font-size: 8px;
+    margin: 0;
+}
+
+p {
+    font-size: 10px;
+    margin-top: 0;
+}
+h1 {
+    margin-bottom: 0;
+}
+
+
+.post-header-icon-left {
+    font-size: 40px;
+    padding: 5px;
+}
+
+.post-header-icon-right {
+    display: flex;
+    font-size: 30px;
+    float: right;
+    margin-left: auto;
+    padding: 5px;
+}
+
+.post-icons{
+    display: flex;
+    padding: 1px;
+    font-size: 25px;
+}
+
+.post-icons-right {   
+    margin-left: 280px;
+   
+}
+
+.footer-text{
+    padding: 10px;
+}
