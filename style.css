@@ -3,21 +3,23 @@
 body {
     background-color: black;
     font-family: "Roboto", sans-serif;
-    padding: %;
-    margin-left: 35%;
-    margin-right: auto;
 }
 
 .post {
     background-color: white;
     height: auto;
     width: 400px;
-
+    margin: auto;
+    
 }
 
 .post-header {
     display: flex;
+    justify-content: space-between;
+}
 
+.post-header-left {
+    display: flex;
 }
 
 .post-header-text {
@@ -40,23 +42,19 @@ h1 {
 }
 
 .post-header-icon-right {
-    display: flex;
     font-size: 30px;
-    float: right;
-    margin-left: auto;
+    /* margin-left: auto; */
     padding: 5px;
 }
 
 .post-icons{
     display: flex;
-    padding: 1px;
+    padding: 0px 5px;
     font-size: 25px;
+    justify-content: space-between;
 }
 
-.post-icons-right {   
-    margin-left: 280px;
-   
-}
+
 
 .footer-text{
     padding: 10px;
